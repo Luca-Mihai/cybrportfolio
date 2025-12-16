@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Web Security | Lucas Mihai</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LM</a>
+    <input id="menu-toggle" class="menu-toggle" type="checkbox">
+    <label class="menu-btn" for="menu-toggle">☰</label>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+        <li><a class="active" href="security.html">Web Security</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <p class="section-kicker">Web Security</p>
+      <h1 class="section-title">Protecting Websites &amp; Users</h1>
+      <p class="section-subtitle">
+        A brief overview of key concepts from the Web Security lecture: DNS, HTTPS, TLS, common attacks,
+        and best practices.
+      </p>
+    </div>
+
+    <section class="card-grid">
+      <article class="card">
+        <h2 class="card-title">What is Web Security?</h2>
+        <p class="card-body">
+          Web security is about safeguarding websites, data, and users from threats and misuse. It focuses on
+          keeping information:
+        </p>
+        <ul class="highlight-list">
+          <li><strong>Confidential</strong> – Only the right people can access it.</li>
+          <li><strong>Accurate (Integrity)</strong> – Data is not changed or tampered with.</li>
+          <li><strong>Available</strong> – The site is up and working when users need it.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">DNS: The Internet’s Phonebook</h2>
+        <p class="card-body">
+          The Domain Name System (DNS) translates human-friendly names like
+          <code>example.com</code> into IP addresses that computers use.
+        </p>
+        <ul class="highlight-list">
+          <li><strong>DNS Spoofing / Hijacking:</strong> Attackers trick users into going to a fake site.</li>
+          <li><strong>Cache Poisoning:</strong> Malicious DNS records are stored in a resolver’s cache.</li>
+          <li><strong>Mitigation:</strong> Use DNSSEC and reputable DNS providers.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">HTTPS &amp; TLS</h2>
+        <p class="card-body">
+          HTTPS (Hypertext Transfer Protocol Secure) uses TLS (Transport Layer Security) to encrypt the
+          connection between the browser and server.
+        </p>
+        <ul class="highlight-list">
+          <li><strong>Encryption:</strong> Protects data in transit from eavesdroppers.</li>
+          <li><strong>Certificates:</strong> Issued by trusted CAs to prove a site’s identity.</li>
+          <li><strong>Padlock icon:</strong> Indicates a secure, HTTPS connection in most browsers.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Common Real-World Issues</h2>
+        <p class="card-body">
+          Some real-world problems include:
+        </p>
+        <ul class="highlight-list">
+          <li>DNS hijacks that redirect users to fake login pages.</li>
+          <li>Expired or misconfigured HTTPS certificates.</li>
+          <li>Sites loading mixed content (secure + insecure resources).</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card-title">Best Practices</h2>
+        <p class="card-body">
+          Even on a small portfolio site, it’s important to think about security:
+        </p>
+        <ul class="highlight-list">
+          <li>Use HTTPS everywhere (GitHub Pages supports HTTPS by default).</li>
+          <li>Keep web dependencies and platforms updated.</li>
+          <li>Avoid collecting sensitive data you don’t really need.</li>
+          <li>Use strong, unique passwords and multi-factor auth for hosting accounts.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Lucas Mihai • Web Security
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

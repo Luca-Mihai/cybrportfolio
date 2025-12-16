@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lucas Mihai | Web Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LM</a>
+    <input id="menu-toggle" class="menu-toggle" type="checkbox">
+    <label class="menu-btn" for="menu-toggle">☰</label>
+    <nav class="site-nav">
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+        <li><a href="security.html">Web Security</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <p class="hero-kicker">CYBR 201 • Web Technologies Essentials</p>
+        <p class="hero-kicker">Portfolio • Fall 2025</p>
+        <h1 class="hero-title">Hi, I'm <span style="color: var(--primary);">Lucas Mihai</span>.</h1>
+        <p class="hero-subtitle">
+          I’m a technology-focused student, founding president of Zeta Beta Tau, former swimming champion,
+          and a big foodie who codes, leads, and vibes to Ken Carson.
+        </p>
+        <div class="hero-tags">
+          <span class="tag">Web Technologies</span>
+          <span class="tag">Cybersecurity</span>
+          <span class="tag">Leadership</span>
+          <span class="tag">Music &amp; Food</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <p class="section-kicker">Overview</p>
+        <h2 class="section-title">What this portfolio shows</h2>
+        <p class="section-subtitle">
+          This site brings together my work from CYBR 201: semantic HTML, responsive CSS, JavaScript
+          practice, and an introduction to web security concepts like DNS, HTTPS, and common attacks.
+        </p>
+      </div>
+
+      <div class="card-grid card-grid-3">
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Semantic HTML &amp; Bio Page</h3>
+            <p class="card-meta">Structure &amp; accessibility</p>
+          </div>
+          <p class="card-body">
+            Clean layout using <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>,
+            <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code>, plus embedded media.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Advanced CSS &amp; Responsive Nav</h3>
+            <p class="card-meta">Design &amp; mobile menu</p>
+          </div>
+          <p class="card-body">
+            Modern layout with flexbox, CSS variables, and a hamburger menu that adapts under 768px.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">JavaScript &amp; Web Security</h3>
+            <p class="card-meta">Interactivity &amp; protection</p>
+          </div>
+          <p class="card-body">
+            Simple scripts for variables, functions, and user input, alongside a summary of web security basics like HTTPS and DNS.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Lucas Mihai • CYBR 201 Web Technologies Essentials
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

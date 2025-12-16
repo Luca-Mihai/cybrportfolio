@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>JavaScript Demos | Lucas Mihai</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LM</a>
+    <input id="menu-toggle" class="menu-toggle" type="checkbox">
+    <label class="menu-btn" for="menu-toggle">☰</label>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="active" href="javascript.html">JavaScript</a></li>
+        <li><a href="security.html">Web Security</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <p class="section-kicker">Module 09</p>
+      <h1 class="section-title">JavaScript Practice Demos</h1>
+      <p class="section-subtitle">
+        These small demos show variables, output methods, and functions with user input — all core topics
+        from the JavaScript module.
+      </p>
+    </div>
+
+    <section class="demo-block">
+      <h2>1. Variables Demo</h2>
+      <p>
+        This example creates several variables that describe me and prints them to the page and console.
+      </p>
+      <button class="btn" type="button" onclick="showVariablesDemo()">Run variables demo</button>
+      <div id="variables-output" class="demo-output"></div>
+    </section>
+
+    <section class="demo-block">
+      <h2>2. Output Methods Demo</h2>
+      <p>
+        JavaScript can show information in different ways: <code>alert()</code>, <code>innerHTML</code>,
+        and <code>console.log()</code>.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem;">
+        <button class="btn" type="button" onclick="showAlertDemo()">alert()</button>
+        <button class="btn btn-outline" type="button" onclick="showInnerHTMLDemo()">innerHTML</button>
+        <button class="btn btn-outline" type="button" onclick="showConsoleLogDemo()">console.log()</button>
+      </div>
+      <div id="output-methods-output" class="demo-output"></div>
+    </section>
+
+    <section class="demo-block">
+      <h2>3. Functions &amp; User Input Demo</h2>
+      <p>
+        Enter your name to see how a function can read input, generate a greeting, and display it on the page.
+      </p>
+      <div class="form-group" style="max-width: 320px; margin-top: 0.75rem;">
+        <label for="username-input">Name</label>
+        <input type="text" id="username-input" placeholder="Type your name here">
+      </div>
+      <div style="display: flex; gap: 0.5rem; margin-bottom: 0.75rem;">
+        <button class="btn" type="button" onclick="greetUser()">Greet me</button>
+        <button class="btn btn-outline" type="button" onclick="clearGreeting()">Clear</button>
+      </div>
+      <div id="greeting-output" class="demo-output"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Lucas Mihai • JavaScript Demos
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

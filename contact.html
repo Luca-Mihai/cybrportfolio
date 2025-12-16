@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact | Lucas Mihai</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">LM</a>
+    <input id="menu-toggle" class="menu-toggle" type="checkbox">
+    <label class="menu-btn" for="menu-toggle">☰</label>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+        <li><a href="security.html">Web Security</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="section-header">
+      <p class="section-kicker">Get in Touch</p>
+      <h1 class="section-title">Contact Me</h1>
+      <p class="section-subtitle">
+        Have questions about my work in CYBR 201, or just want to talk tech, food, or music?
+      </p>
+    </div>
+
+    <section class="card">
+      <form>
+        <div class="form-group">
+          <label for="contact-name">Name</label>
+          <input id="contact-name" type="text" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input id="contact-email" type="email" placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" placeholder="Write your message here"></textarea>
+        </div>
+        <button class="btn" type="submit">Send (demo only)</button>
+      </form>
+      <p style="margin-top: 0.75rem; font-size: 0.85rem; color: var(--muted);">
+        This is a front-end demo form for the portfolio project and does not send real email.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Lucas Mihai • Contact
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
